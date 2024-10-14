@@ -152,7 +152,8 @@ Reference links:
 
 ### Entity relationship diagram
 
-TODO: Add an entity relationship diagram that represents the data model of the system. -->
+<img width="460" alt="Screenshot 2024-10-14 at 21 17 57" src="https://github.com/user-attachments/assets/7338c31e-8b29-4f3f-ac09-1f726383539d">
+
 
 ### Data flow diagram
 
