@@ -16,18 +16,13 @@ The primary objectives of this software project include:
 
 ### Assumptions
 
-TODO: Provide a list of assumptions that are made in the design of the software.
-
-Assumptions are statements about future situations, beyond the control of the project, 
-whose outcome influence the success of a project. Identify basic assumptions upon which 
-the specific software requirements depend such that if the assumptions change, the 
-requirements also change.
+The successful design and implementation of the bank account management system are based on several key assumptions. These assumptions are critical to the project's success, and any changes to them may necessitate adjustments to the software requirements.
 
 Assumptions include:  
-- Availability of a hardware / software platform  
-- Developments in technology  
-- Availability of personnel 
-- Availability of specific equipment
+- It is assumed that the current infrastructure will remain stable and accessible throughout the development lifecycle.
+- The project assumes that no disruptive changes in the technology stack will occur during development.
+- It is assumed that the necessary team members, including developers, testers, and project managers, will be available to work on the project consistently throughout its duration.
+- The development and testing environments assume that the required development machine will remain available, enabling continuous integration and testing during development.
 
 ### Constraints
 
