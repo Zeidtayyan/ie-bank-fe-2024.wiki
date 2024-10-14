@@ -104,11 +104,8 @@ For the UAT environment, the deployment process mirrors production closely, with
 
 ### Security
 
-TODO: describe 5 non functional requirements for application system security controls applied for each environment;
+For our system, all data must be transmitted securely using HTTPS with SSL certificates, ensuring no data is exposed through unsecured connections like HTTP. Azure Active Directory will manage user authentication and authorization, allowing only verified users to access both the application and the database. To further secure the network, access will be restricted to specific IP addresses. Sensitive information, such as passwords and API keys, will be stored securely using Azure Key Vault. Additionally, the application will be protected from potential threats using Azure's DDoS protection and firewalls to safeguard against attacks.
 
-Reference links:
-- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview-security
-- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
 
 ### Availability and reliability
 
