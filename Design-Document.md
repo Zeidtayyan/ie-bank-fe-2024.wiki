@@ -16,13 +16,7 @@ The primary objectives of this software project include:
 
 ### Assumptions
 
-The successful design and implementation of the bank account management system are based on several key assumptions. These assumptions are critical to the project's success, and any changes to them may necessitate adjustments to the software requirements.
-
-Assumptions include:  
-- It is assumed that the current infrastructure will remain stable and accessible throughout the development lifecycle.
-- The project assumes that no disruptive changes in the technology stack will occur during development.
-- It is assumed that the necessary team members, including developers, testers, and project managers, will be available to work on the project consistently throughout its duration.
-- The development and testing environments assume that the required development machine will remain available, enabling continuous integration and testing during development.
+The successful enhancement of the bank account management system relies on the critical assumption that the current IT infrastructure at IE Bank Corp. will continue to function reliably and be readily accessible. This stability is essential for building upon the existing work. Should this assumption change, such as encountering unforeseen issues in the existing codebase or suboptimal design practices, it could greatly affect the project’s progress and necessitate adjustments to the requirements and timelines.
 
 ### Constraints
 
