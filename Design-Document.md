@@ -20,19 +20,10 @@ The successful enhancement of the bank account management system relies on the c
 
 ### Constraints
 
-TODO: Provide a list of constraints that are imposed on the design of the software.
+The primary constraints of the account management system are as follows:
 
-Constraints are conditions outside the control of the project that limit the design 
-alternatives. Describe any high level items that limit the developer's options for designing 
-the software such as: 
-- Standards (including hardware and software) Imposed on the Solution  
-- Schedule  
-- Budget  
-- Preferred Software Programming Language(s)  
-- Required Development Tools  
-- Handling of Security Requirements (if any)  
-- Potential Risks 
-- Policy and Regulation
+- The system must adhere to industry-specific regulations and security protocols, particularly data privacy laws such as GDPR, to ensure the secure handling and storage of customer information.
+- The front-end of the web application is built using Vue.js, while the back-end utilizes Python APIs. To maintain system uniformity and ensure smooth integration, all additional features and updates must be developed using these technologies.
 
 ## General System Description
 
