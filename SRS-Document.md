@@ -109,31 +109,19 @@ For our system, all data must be transmitted securely using HTTPS with SSL certi
 
 ### Availability and reliability
 
-TODO: describe 5 non functional requirements for system availability, which is the time when the application must be available for use and times that are most acceptable for maintenance; and for system reliability, which is the probability that the system will operate without failure over a specified time period. Reliability aims to minimize system failures and downtime, while availability aims to maximize operational time.
-
-Reference links:
-- Service Level Agreements (SLA) for Azure Services: https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services?lang=1
-- Product availability: https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/
-- Azure reliability documentation: https://learn.microsoft.com/en-us/azure/reliability/overview
-- Reliability guides by service: https://learn.microsoft.com/en-us/azure/reliability/overview-reliability-guidance
-- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
-- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
+To ensure availability and reliability, the system must have redundancy across multiple availability zones to prevent a single point of failure, with automatic failover tested regularly. Continuous monitoring should be enabled to detect and alert the support team of any potential issues, ensuring response times within 15 minutes. Backups should be performed daily and stored across multiple regions, with a maximum recovery time of 30 minutes. The system must maintain a high reliability rate, targeting at least 200 hours of continuous operation between failures, with any failures addressed within 30 minutes. Regular load and stress testing should be conducted to confirm the system’s ability to handle peak loads without degradation.
 
 ### Recoverability
 
-TODO: describe 5 non functional requirements for system recoverability, which is the ability to restore the system to a specified operational level after a disaster or other failure. Recoverability aims to minimize the time and data lost during a system failure.
+For the system's recoverability, frequent automated backups must be conducted every 30 minutes to minimize data loss in the event of a failure. A Recovery Time Objective (RTO) of 30 minutes or less should be established to restore operations quickly. The system should leverage geographic redundancy, replicating key services and databases across multiple regions for swift failover in case of local failures. A comprehensive disaster recovery plan should be in place, regularly updated, and tested to ensure its effectiveness. Continuous monitoring of the system's health will trigger alerts for immediate corrective actions when failures occur, ensuring timely recovery.
 
-Reference links:
-- Disaster recovery overview: https://learn.microsoft.com/en-us/azure/reliability/disaster-recovery-overview
-- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
-- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
+
 
 ### Business Continuity
 
-TODO: describe 5 non functional requirements for business continuity, which is the ability of an organization to maintain essential functions during, as well as after, a disaster has occurred. Business continuity aims to minimize the impact of a disaster on the organization.
+To support business continuity, the system must store copies of critical data (such as the PostgreSQL database) in geographically distributed data centers for backup. The application should employ redundant systems, including load balancers and failover mechanisms, to ensure traffic is rerouted to operational components if any failure occurs. Regular disaster recovery drills should be performed to test the effectiveness of the business continuity plan, and ensure personnel are familiar with the necessary steps during a disaster. A clear communication plan must be established to inform users of system status, recovery times, and alternative methods of accessing critical services. Establishing clear SLAs with defined uptime and recovery time objectives will help manage customer expectations and ensure trust in the system's reliability during disruptions.
 
-Reference links:
-- Business Continuity Management Program: https://learn.microsoft.com/en-us/azure/reliability/business-continuity-management-program
+
 
 ### Cost management
 
