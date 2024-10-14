@@ -51,9 +51,7 @@ Reference links:
 
 ### Environments design
 
-TODO: Describe the environments the proposed system requires: local development environment, cloud  development environment and user acceptance test environment.
-
-Describe the purpose of each environments and the components they are made of.
+For this project, three primary environments are established: local, cloud development, and UAT (user acceptance testing). The local environment is used at the initial phase of development, where developers create and test the first versions of the code on their own machines. After the code reaches a stable point, it is transferred to the cloud development environment, where integration and more extensive testing occur in a setup that mimics the actual production environment. Finally, the UAT environment is designed for end-user testing to verify that the application meets all requirements before it is ready for production deployment. Each environment serves a vital role throughout the development cycle, ensuring that the system is built, tested, and improved efficiently at every stage.
 
 ### Release strategy
 
