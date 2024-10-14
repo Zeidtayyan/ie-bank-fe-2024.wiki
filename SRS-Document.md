@@ -125,23 +125,11 @@ To support business continuity, the system must store copies of critical data (s
 
 ### Cost management
 
-TODO: describe 5 non functional requirements for cost management, which is the process of planning and controlling the budget of a project or business. Cost management aims to minimize the cost of the project or business.
-
-Reference links:
-- Gets started: Manage cloud costs: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/get-started/manage-costs
-- Azure App Service: https://azure.microsoft.com/en-us/pricing/details/app-service/linux
-- PostgreSQL: https://azure.microsoft.com/en-us/pricing/details/postgresql/flexible-server/
+To optimize costs, the system can leverage Azure’s Business Critical tier for databases, providing high resilience with isolated replicas, at a cost of approximately €790 per month for 10GB. By utilizing Reserved Instances with 1-year or 3-year commitments, we can reduce this cost. For primary storage, the PostgreSQL Database offers a cost-efficient solution at around €140 per month for 10GB of storage in Spain, with auto-scaling to prevent over-provisioning during low-demand periods. Azure Application Insights charges €0.009 per additional API request beyond the 1,000 free API calls per day. Given our expected 7,000 API calls daily, we estimate a daily cost of €0.06. To reduce API costs, we can adjust polling intervals or batch requests. Lastly, Azure’s cost management tools will enable us to set up alerts and track budget usage, helping avoid unexpected spikes and further reducing costs by selecting regions with lower pricing.
 
 ### System maintenance and support
 
-TODO: describe 5 non functional requirements for system maintenance and support, which is the process of maintaining and supporting the system for end users in production. System maintenance and support aims to minimize the time and effort required to maintain and support the system.
-
-Reference links:
-- Azure Monitor overview: https://learn.microsoft.com/en-us/azure/azure-monitor/overview
-- Azure Application Insights overview: https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview
-- Overview of Log Analytics in Azure Monitor: https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview
-- Apply design principles and advanced operations: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/design-principles
-- Workload operations in cloud management: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/considerations/workload
+To maintain system stability, regular software updates must be scheduled for applying security patches and performance improvements with minimal disruption. An automated monitoring system should be in place, tracking performance metrics, error logs, and system health to detect issues and enable rapid resolution. User support will be provided via a dedicated help desk or ticketing system to promptly handle customer inquiries or technical issues. System documentation, including architecture and API references, should be maintained and regularly updated to support both developers and end-users. Finally, a disaster recovery and incident response plan must be established to ensure fast restoration of services and data integrity during outages, minimizing downtime and preventing data loss.
 
 ## Software modelling
 
