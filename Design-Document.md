@@ -4,13 +4,13 @@ The IE Bank Corp has recognised the need to upgrade its bank account management 
 
 The Key Features of the project:
 
-- The web application will display a home page upon opening the root URL of the current website, providing users with easy navigation.
-- The application will allow users to add a new field for bank account data, specifically for the country, enabling users to submit the account country when creating a new account.
+- The web application will present a homepage when users access the root URL of the website, offering a straightforward interface for easy navigation.
+- The application will also include a new field for bank account details, specifically allowing users to enter the country when setting up a new account.
 
 The primary objectives of this software project include:
 
-- Implementing a functional home page for the web application.
-- Integrating a new field for account country submission during account creation.
+- Developing a fully functional homepage for the web application.
+- Adding a new field to capture the account country during the account creation process.
 
 ## Assumptions and Constrains
 
