@@ -29,7 +29,13 @@ The primary constraints of the account management system are as follows:
 
 ### System Context
 
-TODO: Describe the functions of each component and identify the respective interfaces (frontend, backend, database)
+The Bank Account Management System enables users to manage their bank accounts through a user-facing web application. It consists of three main components: a frontend (Bank Web Interface), a backend (Bank API), and a database (Account Storage - PostgreSQL).
+
+- The Bank Web Interface is what users interact with directly, allowing them to access and manage their accounts through a simple and intuitive interface.
+
+- The Bank API operates behind the scenes. When users perform actions such as submitting a form or viewing account details, the API processes these requests, ensuring that the necessary operations are performed on the database.
+
+- The Account Storage (PostgreSQL Database) securely holds all account data, including account balances, transactions, and personal details. The backend communicates with this database to fetch or update data based on the user's interactions through the web interface.
 
 ### Infrastructure Architecture design
 
