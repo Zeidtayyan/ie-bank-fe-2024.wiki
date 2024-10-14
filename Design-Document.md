@@ -55,7 +55,9 @@ For this project, three primary environments are established: local, cloud devel
 
 ### Release strategy
 
-TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
+The release strategy for this project ensures efficient deployment across the local, cloud development, and UAT environments. Initially, code is developed and tested locally, then pushed to a version control system like GitHub, which integrates with CI/CD pipelines for automated deployment. The cloud development environment uses this pipeline to build, test, and deploy code, with necessary elements like configuration files and infrastructure (e.g., Azure App Service, PostgreSQL) managed seamlessly.
+
+For the UAT environment, the deployment process mirrors production closely, with additional infrastructure such as load balancers and monitoring tools. This ensures a stable environment for user testing, where feedback is collected to finalize the application. This streamlined release strategy uses automated testing and CI/CD to ensure smooth transitions between environments, minimizing risk and ensuring quality at each stage.
 
 ## Functional requirements
 
