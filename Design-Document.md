@@ -1,14 +1,15 @@
 ## Introduction
 
-TODO: Provide a Product Description.
+The IE Bank Corp has recognised the need to upgrade its bank account management system to meet modern user expectations and ensure the continued growth of the bank's services. The current system, while functional, lacks some key features and capabilities that are now essential for an optimal user experience and operational efficiency.
 
-- Describe why the software (or upgrade) is being developed,  
-- List the most important features and capabilities,  
-- What is the software project intended to accomplish (objectives) 
+The Key Features of the project:
 
-This section should also summarize the decision to develop software of a particular type. 
-For some software types, certain sections are not applicable
+The web application will display a home page upon opening the root URL of the current website, providing users with easy navigation.
+The application will allow users to add a new field for bank account data, specifically for the country, enabling users to submit the account country when creating a new account.
+Hence, the primary objectives of this software project include:
 
+Implementing a functional home page for the web application.
+Integrating a new field for account country submission during account creation.
 
 ## Assumptions and Constrains
 
