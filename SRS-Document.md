@@ -61,13 +61,46 @@ For the UAT environment, the deployment process mirrors production closely, with
 
 ## Functional requirements
 
-TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
-- Describe engineering algorithms and business rules to be used in general terms  
-- Describe sources of inputs (manual data entry, read files, etc.) 
-- Describe the range of validity of input and validation  
-- Describe any processing requirements: such as validity checks, sequence of operations, error handling, or responses to abnormal situations and degraded operations  
-- Describe the outputs required: such as report formats, plotting, etc. 
-- Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM) helps track the requirements and features of the software throughout the software process.
+1- User Registration:
+Users can register by providing their name, email, and password. Input validation ensures correct data formats and completeness.
+2- User Login:
+Users log in with their email and password. Accounts are locked after three failed attempts, with recovery options provided.
+3- Create New Bank Account:
+Users can create a new account by selecting the account type, currency, and country. All fields are validated before submission.
+4- Retrieve Account Details:
+Users can view account details, including balance and recent transactions, retrieved in real-time from the database.
+5- Deposit Funds:
+Users can deposit funds into their account. The system validates the deposit amount and updates the balance instantly.
+6- Withdraw Funds:
+Users can withdraw funds, with the system ensuring sufficient balance before processing. The account balance updates in real-time.
+7- Transfer Funds Between Accounts:
+Users can transfer funds between accounts, with validation for account numbers and available balance before completing the transfer.
+8- Check Account Balance:
+Users can check their account balance at any time, with real-time updates displayed from the database.
+9- View Transaction History:
+Users can view their transaction history, with transactions displayed chronologically and filter options available.
+10- Edit Account Information:
+Users can edit account details like name and country, with input validation ensuring accurate information.
+11- Close Bank Account:
+Users can close an account if there is no remaining balance, with warnings provided before account closure.
+12- Currency Conversion:
+The system supports currency conversion during transfers using real-time exchange rates from an external API.
+13- Generate Account Statements:
+Users can generate and download monthly account statements in PDF format, summarizing their transactions.
+14- Error Handling on Invalid Inputs:
+The system displays error messages for invalid inputs, such as incorrect account details or incomplete forms.
+15- Two-Factor Authentication:
+The system uses two-factor authentication for sensitive actions like account changes and high-value transactions.
+16- Account Activity Notifications:
+Users receive notifications via email or SMS for significant activities like deposits, withdrawals, or failed login attempts.
+17- User Account Locking and Recovery:
+Accounts are locked after multiple failed login attempts, with users able to recover their account via password reset.
+18- Data Encryption and Security:
+All sensitive data is encrypted during transmission and storage to comply with security standards and regulations.
+19- Admin User Management:
+Admins can manage user accounts, including resetting passwords, unlocking accounts, and viewing user activity logs.
+20- Audit Logs for Transactions:
+The system generates audit logs for all transactions, including timestamps and user details for traceability and security.
 
 ## Non-functional requirements
 
