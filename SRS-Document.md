@@ -157,7 +157,8 @@ Reference links:
 
 ### Data flow diagram
 
-TODO: Add a data flow diagram that represents the data flow of the system. -->
+<img width="593" alt="Screenshot 2024-10-14 at 21 40 54" src="https://github.com/user-attachments/assets/13220dd9-1d35-46d1-896f-385cc3f0388f">
+
 
 ## Software Quality Assurance (SQA) requirements
 
