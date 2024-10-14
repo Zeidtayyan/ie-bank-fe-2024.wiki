@@ -157,7 +157,7 @@ Reference links:
 
 ### Data flow diagram
 
-<img width="593" alt="Screenshot 2024-10-14 at 21 40 54" src="https://github.com/user-attachments/assets/13220dd9-1d35-46d1-896f-385cc3f0388f">
+<img width="594" alt="Screenshot 2024-10-14 at 21 42 17" src="https://github.com/user-attachments/assets/625e576d-2859-4ed8-9458-efd1a8fa9049">
 
 
 ## Software Quality Assurance (SQA) requirements
